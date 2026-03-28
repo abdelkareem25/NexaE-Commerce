@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="D:/GITHUB Uploader/NexaCommerce/Nexa.Api/Nexa.Api.csproj" />
+  <Project Path="D:/GITHUB Uploader/NexaCommerce/Nexa.Application/Nexa.Application.csproj" />
+  <Project Path="D:/GITHUB Uploader/NexaCommerce/Nexa.Domain/Nexa.Domain.csproj" />
+  <Project Path="D:/GITHUB Uploader/NexaCommerce/Nexa.Infrastructure/Nexa.Infrastructure.csproj" />
+</Solution>
